@@ -1,0 +1,3 @@
+AI ga berlgan promt: Python aiogram 3 va GEMINI REST API (requests) yordamida telegram bot yoz. System promt IT LIVE kurslari bo'yicha yordamchi bo'lsin kalitlar .env dan olinsin va API ishlamasa tushunarli xabar chiqsin
+
+kamchiliklar: har qanday savoldan keyin u IT Livening rasmiy kanalini taklif qilayabdi alsida savolga to'lliq javob berishi kerak va kurslar haqida malumot savolini bergan IT Live ning rasmiy kanalini berishi kerak eid lekin har savolda rasmiy kanalni berayapdi

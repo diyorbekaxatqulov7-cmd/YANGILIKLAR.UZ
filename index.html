@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <form>
+    <h2>Contact Form</h2>
+
+    <label for="n">Name</label>
+    <input id="n" type="text" placeholder="Name" autocomplete="name" required>
+
+    <label for="e">Email</label>
+    <input id="e" type="emila" placeholder="Email" autocomplete="email" required>
+
+    <label for="p">Phone</label>
+    <input id="p" type="tel" pattern="\+998 \d{2} \d{3} \d{2} \d{2}" placeholder="+998 90 123 45 67" aria-autocomplete="tel" required>
+
+    <label for="m">Message</label>
+    <textarea  id="m" rows="3" placeholder="Message" required></textarea>
+
+    <button>Send Message</button>
+  </form>
+</body>
+</html>
