@@ -1,42 +1,54 @@
-*{ box-sizing: border-box; font-family: Arial, sans-serif;}
+*{margin: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+.portfolio {padding: 30px 10%; text-align: center;}
+.portfolio b {font-size: 26px;}
+.portfolio b span{color: red;}
+.portfolio h2{margin: 10px 0 6px;}
+.portfolio p {color: #666; font-size: 13px; margin-bottom: 24px;}
 
-form{
-  width: 320px;
-  margin: 40px auto;
+.portfolio__grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.portfolio__item{
+  position: relative;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.portfolio__image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio__item div{
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0 .6);
   display: flex;
-  flex-direction: column;
-  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: .3s;
 }
 
-h2{text-align: center; margin-bottom: 10px; font-size: 20px;}
-label{font-size: 13px; color: #374151;}
+.portfolio__item:hover div{opacity: 1;}
 
-input, textarea {
-  padding: 8px 10px;
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
-  font-size: 13px;
-}
-
-input:focus, textarea:focus{
-  outline: none;
-  border-color: #2563eb;
-}
-
-input:not(:placeholder-shown):invalid {
-  border-color: #dc2626;
-}
-
-button{
-  margin-top: 6px;
-  padding: 10px;
-  background: #2563eb;
+.portfolio__item a {
   color: #fff;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 6px 14px;
+  border-radius: 5px;
 }
 
-button:hover{
-  background: #1d4ed8;
+@media (max-width: 768px) {
+  .portfolio__grid {grid-template-columns: repeat(2, 1fr);}
+}
+
+@media (max-width: 450px) {
+  .portfolio__grid {grid-template-columns: 1fr;}
 }

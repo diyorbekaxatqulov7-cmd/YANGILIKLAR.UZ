@@ -3,26 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Form</title>
+  <title>Portfolio</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <form>
-    <h2>Contact Form</h2>
+  <section class="portfolio">
+    <b><span>IT</span>Live</b>
+    <h2>Portfolio</h2>
+    <p>Failure will never overtake me if my determain to succeed is strong enough.</p>
 
-    <label for="n">Name</label>
-    <input id="n" type="text" placeholder="Name" autocomplete="name" required>
-
-    <label for="e">Email</label>
-    <input id="e" type="emila" placeholder="Email" autocomplete="email" required>
-
-    <label for="p">Phone</label>
-    <input id="p" type="tel" pattern="\+998 \d{2} \d{3} \d{2} \d{2}" placeholder="+998 90 123 45 67" aria-autocomplete="tel" required>
-
-    <label for="m">Message</label>
-    <textarea  id="m" rows="3" placeholder="Message" required></textarea>
-
-    <button>Send Message</button>
-  </form>
+    <div class="portfolio__grid">
+      <div class="portfolio__item">
+        <img src="./img/1.jpg" alt="1" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+      <div class="portfolio__item">
+        <img src="./img/2.jpg" alt="2" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+      <div class="portfolio__item">
+        <img src="./img/3.jpg" alt="3" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+      <div class="portfolio__item">
+        <img src="./img/4.jpg" alt="4" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+      <div class="portfolio__item">
+        <img src="./img/5.jpg" alt="5" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+      <div class="portfolio__item">
+        <img src="./img/6.jpg" alt="6" class="portfolio__image">
+        <div><a href="#">View</a></div>
+      </div>
+    </div>
+  </section>
 </body>
 </html>
