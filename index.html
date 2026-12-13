@@ -3,41 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="./css/style.css">
+  <title>YANGILIKLAR.UZ — Bosh sahifa</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <section class="portfolio">
-    <b><span>IT</span>Live</b>
-    <h2>Portfolio</h2>
-    <p>Failure will never overtake me if my determain to succeed is strong enough.</p>
 
-    <div class="portfolio__grid">
-      <div class="portfolio__item">
-        <img src="./img/1.jpg" alt="1" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
-      <div class="portfolio__item">
-        <img src="./img/2.jpg" alt="2" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
-      <div class="portfolio__item">
-        <img src="./img/3.jpg" alt="3" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
-      <div class="portfolio__item">
-        <img src="./img/4.jpg" alt="4" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
-      <div class="portfolio__item">
-        <img src="./img/5.jpg" alt="5" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
-      <div class="portfolio__item">
-        <img src="./img/6.jpg" alt="6" class="portfolio__image">
-        <div><a href="#">View</a></div>
-      </div>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="./index.html" class="logo">YANGILIKLAR<span>.UZ</span></a>
+      <nav class="nav">
+        <a href="./index.html" class="active">Bosh sahifa</a>
+        <a href="./article.html">Maqola</a>
+        <a href="./contact.html">Aloqa</a>
+      </nav>
     </div>
-  </section>
+  </header>
+
+  <main class="container">
+    <!-- Bosh yangilik (Hero) -->
+    <section class="hero">
+      <span class="badge">Dolzarb</span>
+      <h1>O‘zbekistonda IT va sun’iy intellekt ta’limi yangi bosqichga chiqmoqda</h1>
+      <p>Yosh dasturchilar uchun zamonaviy frontend va backend yo‘nalishlarida amaliy loyihalar soni ortib bormoqda.</p>
+      <a href="./article.html" class="btn">Batafsil o‘qish</a>
+    </section>
+
+    <!-- Kategoriyalar bo'limi -->
+    <section class="section">
+      <h2 class="section__title">Kategoriyalar</h2>
+      <div class="categories">
+        <!-- KATEGORIYA KARTASI (Ustoz yangi kategoriya so'rasa, shundan nusxa oling) -->
+        <article class="cat-card">
+          <h3>Texnologiya</h3>
+          <p>Dasturlash, sun’iy intellekt va gadjetlar olami.</p>
+        </article>
+
+        <article class="cat-card">
+          <h3>Sport</h3>
+          <p>Futbol, shaxmat va xalqaro musobaqa natijalari.</p>
+        </article>
+
+        <article class="cat-card">
+          <h3>Iqtisodiyot</h3>
+          <p>Moliya, biznes va startap loyihalar tahlili.</p>
+        </article>
+
+        <article class="cat-card">
+          <h3>Ta’lim</h3>
+          <p>Oliy ta’lim, grantlar va zamonaviy kasblar.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- So'nggi yangiliklar bo'limi -->
+    <section class="section">
+      <h2 class="section__title">So‘nggi yangiliklar</h2>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-thumb thumb-blue">TEXNOLOGIYA</div>
+          <div class="news-body">
+            <span class="news-date">13-dekabr, 2026</span>
+            <h3>Web-dasturlashda responsive dizaynning eng muhim 5 qoidasi</h3>
+            <p>Mobil va desktop ekranlarda sayt birdek chiroyli ochilishi uchun Flexbox va Grid imkoniyatlari.</p>
+            <a href="./article.html" class="read-more">O‘qish →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-thumb thumb-green">SPORT</div>
+          <div class="news-body">
+            <span class="news-date">12-dekabr, 2026</span>
+            <h3>O‘zbekiston shaxmatchilari xalqaro turnirda peshqadamlik qilmoqda</h3>
+            <p>Yosh grossmeysterlar hal qiluvchi turlarda ishonchli g‘alabalarni qo‘lga kiritishdi.</p>
+            <a href="./article.html" class="read-more">O‘qish →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-thumb thumb-dark">IQTISODIYOT</div>
+          <div class="news-body">
+            <span class="news-date">11-dekabr, 2026</span>
+            <h3>Mahalliy IT-kompaniyalar eksport hajmi rekord darajaga yetdi</h3>
+            <p>Yangi rezidentlar soni ortishi bilan raqamli xizmatlar bozori kengaymoqda.</p>
+            <a href="./article.html" class="read-more">O‘qish →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 YANGILIKLAR.UZ — Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
